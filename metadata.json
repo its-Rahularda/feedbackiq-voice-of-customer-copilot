@@ -1,0 +1,6 @@
+{
+  "name": "FeedbackIQ – Voice of Customer Copilot",
+  "description": "AI-powered Voice of Customer SaaS platform that helps product managers analyze feedback, uncover recurring issues, prioritize features, and ask grounded questions with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
