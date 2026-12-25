@@ -76,16 +76,16 @@ Manually analysing hundreds of feedback entries can be time-consuming and makes 
 ## 📸 Application Screenshots
 
 ### Dashboard
-![FeedbackIQ Dashboard](screenshots/dashboard.png)
+!(Dashboard.png)
 
 ### Sentiment Analysis
-![Sentiment Analysis](screenshots/sentiment.png)
+!(Sentiment Analysis.png)
 
 ### Customer Pain Points
-![Customer Pain Points](screenshots/pain-points.png)
+!(painpoint.png)
 
 ### AI Copilot
-![AI Copilot](screenshots/ai-copilot.png)
+!(AI Copilot.png)
 
 ## 🛠️ Technology Stack
 
