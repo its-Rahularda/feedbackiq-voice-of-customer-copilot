@@ -2,7 +2,7 @@
 
 **Turning customer feedback into actionable product insights using AI.**
 
-[Live Demo](https://feedbackiq-voice-of-customer-copilot.ai.studio/)
+[🚀 Live Demo](https://feedbackiq-voice-of-customer-copilot.ai.studio/) | [💻 GitHub Repository](https://github.com/its-Rahularda/feedbackiq-voice-of-customer-copilot)
 
 ---
 
@@ -10,19 +10,21 @@
 
 FeedbackIQ is an AI-powered Voice of Customer (VoC) analytics tool designed to help Product Managers and Customer Experience teams understand customer feedback and identify opportunities for product improvement.
 
-The platform allows users to upload customer feedback through CSV files and uses AI to analyse sentiment, identify recurring themes, discover customer pain points and generate actionable insights.
+The application allows users to upload customer feedback through CSV files and uses Google's Gemini AI to analyse sentiment, identify recurring themes, discover customer pain points and generate actionable insights.
+
+The goal is to reduce manual feedback analysis and make customer insights easier to explore.
 
 ## 🎯 Problem Statement
 
-Product teams receive customer feedback from multiple channels, making it difficult to understand customer problems and identify recurring patterns.
+Product teams receive customer feedback from multiple channels, making it difficult to identify recurring problems and understand customer needs.
 
 Manually analysing hundreds of feedback entries can be time-consuming and makes it challenging to:
 
 - Identify common customer complaints.
-- Understand customer sentiment.
+- Understand overall customer sentiment.
 - Discover frequently requested features.
-- Identify critical customer pain points.
-- Prioritise product improvements.
+- Identify recurring customer pain points.
+- Find opportunities for product improvement.
 
 **FeedbackIQ aims to simplify this process by converting unstructured customer feedback into meaningful product insights.**
 
@@ -36,31 +38,31 @@ Manually analysing hundreds of feedback entries can be time-consuming and makes 
 
 ## ✨ Key Features
 
-**1. CSV Feedback Upload**
-- Upload customer feedback datasets.
+### 1. CSV Feedback Upload
+- Upload customer feedback datasets using CSV files.
 - Import multiple feedback records.
 - Process structured feedback data.
 
-**2. AI Sentiment Analysis**
+### 2. AI Sentiment Analysis
 - Classifies feedback into positive, negative and neutral categories.
 - Helps understand overall customer sentiment.
 
-**3. Theme Detection**
+### 3. Theme Detection
 - Identifies recurring topics in customer feedback.
 - Highlights common issues and patterns.
 
-**4. Pain Point Identification**
+### 4. Customer Pain Point Identification
 - Helps discover frequently reported customer problems.
 - Makes important customer complaints easier to identify.
 
-**5. Feature Request Analysis**
+### 5. Feature Request Analysis
 - Identifies product improvement suggestions from customer feedback.
 
-**6. Insights Dashboard**
+### 6. Insights Dashboard
 - Displays feedback statistics and sentiment distribution.
 - Helps users understand the overall feedback landscape.
 
-**7. AI Copilot**
+### 7. AI Copilot
 - Allows users to ask questions about uploaded feedback.
 - Helps explore customer problems and insights using natural language.
 
@@ -69,83 +71,46 @@ Manually analysing hundreds of feedback entries can be time-consuming and makes 
 1. Upload a customer feedback CSV file.
 2. Import feedback into the application.
 3. Run AI-powered feedback analysis.
-4. Analyse sentiment and recurring themes.
-5. Explore customer pain points and feature requests.
+4. Explore sentiment distribution and recurring themes.
+5. Review customer pain points and feature requests.
 6. Use the AI Copilot to ask questions about the feedback.
 
 ## 📸 Application Screenshots
 
 ### Dashboard
-![Dashboard](Dashboard.png)
+
+![FeedbackIQ Dashboard](Dashboard.png)
 
 ### Sentiment Analysis
-![Sentiment Analysis](Sentiment%20Analysis.png)
+
+![FeedbackIQ Sentiment Analysis](Sentiment%20Analysis.png)
 
 ### Customer Pain Points
-![Pain Points](Painpoint.png)
+
+![FeedbackIQ Customer Pain Points](Painpoint.png)
 
 ### AI Copilot
-![AI Copilot](AI%20Copilot.png)
+
+![FeedbackIQ AI Copilot](AI%20Copilot.png)
 
 ## 🛠️ Technology Stack
 
-- React
-- TypeScript
-- Google Gemini API
-- Node.js
-- Google AI Studio
+| Technology | Purpose |
+|---|---|
+| React | Frontend user interface |
+| TypeScript | Application development |
+| Google Gemini API | AI-powered feedback analysis |
+| Node.js | Backend runtime |
+| Express.js | Backend server |
+| Vite | Development and build tooling |
+| Google AI Studio | AI-assisted application development |
 
 ## 🧠 Product Management Approach
 
-This project focuses on applying Product Management concepts to a real-world problem.
+This project focuses on applying Product Management concepts to a practical customer problem.
 
 Key areas explored:
 
 - Problem identification
-- User and target audience definition
-- Product requirement thinking
-- MVP scope definition
-- Feature prioritisation
-- User workflow design
-- AI-powered product solutions
-- Customer feedback analysis
-
-## 🚀 Future Improvements
-
-- Direct integration with Google Play Store reviews.
-- Integration with customer support platforms.
-- Historical sentiment and trend tracking.
-- Advanced feedback filtering.
-- Team collaboration and shared dashboards.
-- Improved evidence-based product recommendations.
-
-## ⚠️ Limitations
-
-- The current MVP supports CSV-based feedback uploads.
-- Analysis depends on the quality of the uploaded data and AI-generated output.
-- AI-generated insights should be reviewed before making product decisions.
-- Direct integrations with external feedback platforms are not currently available.
-
-## 📊 Demo Dataset
-
-A synthetic customer feedback dataset can be used to demonstrate the application's capabilities.
-
-The demo data is generated for testing purposes and does not represent actual customer research.
-
----
-
-## 👨‍💻 Project Information
-
-**Project Name:** FeedbackIQ – Voice of Customer Copilot
-
-**Category:** Product Management / AI Product
-
-**Project Type:** Personal Portfolio Project
-
-**Live Application:** https://feedbackiq-voice-of-customer-copilot.ai.studio/
-
-**Built with:** Google AI Studio and Google Gemini
-
----
-
-*Designed and developed as a personal project to explore how AI can help product teams understand customer needs and make better product decisions.*
+- Target user definition
+- Understanding customer pain points
